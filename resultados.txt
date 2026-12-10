@@ -1,0 +1,18 @@
+Metodo: contracao
+Caracteres originais: 113560
+Caracteres finais: 79172
+Caracteres poupados: 34388
+Palavras substituidas: 14022
+Reducao (%): 30.2818
+Metodo: truncagem
+Caracteres originais: 113560
+Caracteres finais: 108156
+Caracteres poupados: 5404
+Palavras substituidas: 2885
+Reducao (%): 4.75872
+Metodo: metodo3
+Caracteres originais: 113560
+Caracteres finais: 93125
+Caracteres poupados: 20435
+Palavras substituidas: 8701
+Reducao (%): 17.9949
